@@ -5,7 +5,7 @@
 <h1 align="center">Periferal</h1>
 
 <p align="center">
-  Specs that you and your agents write together. Markdown files on your Mac.<br>
+  Product Specs that you and your agents collaborate over. Everything is synced into local markdown files.<br>
   <a href="https://github.com/the-DevTools-co/periferal/releases/latest"><b>Download for macOS</b></a>
   · <a href="https://periferal.dev/downloads/">Release notes</a>
   · <a href="https://github.com/the-DevTools-co/periferal/issues/new/choose">Report a bug</a>
