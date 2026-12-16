@@ -20,6 +20,43 @@
       ]
     },
     {
+      "version": "0.5.1",
+      "date": "2026-12-16",
+      "title": "Settings and the workspace open as tabs",
+      "summary": "Settings and the workspace overview now open in tabs beside your documents, connected tools show at a glance, and a few fixes.",
+      "changes": [
+        {
+          "type": "improved",
+          "heading": "Settings and the workspace open as tabs.",
+          "text": "Open Settings or the workspace overview and it gets a tab next to your documents. Close it, reopen it, and it's remembered like any document tab."
+        },
+        {
+          "type": "improved",
+          "heading": "Connected tools at a glance.",
+          "text": "In Settings → Connections and the setup wizard, a connected tool's line now starts with a green check."
+        },
+        {
+          "type": "improved",
+          "heading": "Go to a thread from the Inbox.",
+          "text": "Click a thread's id in the Inbox's thread card to go straight to the thread in its document."
+        },
+        {
+          "type": "fixed",
+          "heading": "Fixes and polish.",
+          "text": "Smaller fixes across the app.",
+          "points": [
+            "The Inbox's lists keep their scrollbar after you fold a section and open it again;",
+            "Get started records when you finished it, even while it's hidden from the sidebar."
+          ]
+        }
+      ],
+      "files": {
+        "arm64": { "url": "https://github.com/the-DevTools-co/periferal/releases/download/v0.5.1/Periferal-0.5.1-arm64.dmg", "size": 139351847 },
+        "x64": { "url": "https://github.com/the-DevTools-co/periferal/releases/download/v0.5.1/Periferal-0.5.1-x64.dmg", "size": 146434420 }
+      },
+      "update": "https://github.com/the-DevTools-co/periferal/releases/download/v0.5.1/latest-mac.yml"
+    },
+    {
       "version": "0.5.0",
       "date": "2026-12-16",
       "title": "A guided start: setup wizard, product tour and Get started",
