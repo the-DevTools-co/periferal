@@ -20,6 +20,37 @@
       ]
     },
     {
+      "version": "0.5.2",
+      "date": "2026-12-16",
+      "title": "Report bugs and request features from the app",
+      "summary": "A new Feedback button sends bug reports and feature requests straight to GitHub, and Periferal now updates itself from its releases on GitHub.",
+      "changes": [
+        {
+          "type": "new",
+          "heading": "Report a bug or request a feature.",
+          "text": "Click Feedback at the bottom of the sidebar to open a bug report or a feature request on GitHub, with your Periferal and macOS versions already filled in."
+        },
+        {
+          "type": "improved",
+          "heading": "Updates from GitHub.",
+          "text": "Every version, its notes and its downloads now live on GitHub, and Periferal finds and installs its updates there. Updating is still one click."
+        },
+        {
+          "type": "fixed",
+          "heading": "Fixes and polish.",
+          "text": "Smaller fixes across the app.",
+          "points": [
+            "A menu you open from the sidebar while it peeks over the page no longer closes the sidebar."
+          ]
+        }
+      ],
+      "files": {
+        "arm64": { "url": "https://github.com/the-DevTools-co/periferal/releases/download/v0.5.2/Periferal-0.5.2-arm64.dmg", "size": 139352026 },
+        "x64": { "url": "https://github.com/the-DevTools-co/periferal/releases/download/v0.5.2/Periferal-0.5.2-x64.dmg", "size": 146432429 }
+      },
+      "update": "https://github.com/the-DevTools-co/periferal/releases/download/v0.5.2/latest-mac.yml"
+    },
+    {
       "version": "0.5.1",
       "date": "2026-12-16",
       "title": "Settings and the workspace open as tabs",

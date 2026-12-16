@@ -1,5 +1,24 @@
 # Changelog
 
+## 0.5.2 · 2026-12-16
+
+**Report bugs and request features from the app**
+
+A new Feedback button sends bug reports and feature requests straight to GitHub, and Periferal now updates itself from its releases on GitHub.
+
+### New
+
+- **Report a bug or request a feature.** Click Feedback at the bottom of the sidebar to open a bug report or a feature request on GitHub, with your Periferal and macOS versions already filled in.
+
+### Improved
+
+- **Updates from GitHub.** Every version, its notes and its downloads now live on GitHub, and Periferal finds and installs its updates there. Updating is still one click.
+
+### Fixed
+
+- **Fixes and polish.** Smaller fixes across the app.
+  - A menu you open from the sidebar while it peeks over the page no longer closes the sidebar.
+
 ## 0.5.1 · 2026-12-16
 
 **Settings and the workspace open as tabs**
