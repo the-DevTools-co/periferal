@@ -1,0 +1,25 @@
+name: Request a feature
+description: An idea for something Periferal could do, or do better.
+labels: [enhancement, needs-triage]
+body:
+  - type: markdown
+    attributes:
+      value: This issue is **public**. Leave out anything private from your documents.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: The problem or the moment it would help, more than the solution.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help?
+      description: How you picture it. Sketches and screenshots welcome.
+  - type: input
+    id: environment
+    attributes:
+      label: Version
+      description: Filled in when you request from the app.
+      placeholder: Periferal 0.6.0 · macOS 15.2 · Apple silicon

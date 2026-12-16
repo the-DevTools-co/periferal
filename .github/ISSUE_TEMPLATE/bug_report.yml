@@ -1,0 +1,39 @@
+name: Report a bug
+description: Something in Periferal doesn't work as it should.
+labels: [bug, needs-triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! This issue is **public**: leave out anything private from your documents (their text, names, paths).
+        Security problems go to [SECURITY.md](https://github.com/the-DevTools-co/periferal/blob/main/SECURITY.md), never here.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead. Screenshots and recordings help a lot. Drag them in here.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open a document
+        2. …
+  - type: input
+    id: environment
+    attributes:
+      label: Version
+      description: Filled in when you report from the app. Otherwise see Periferal → About Periferal.
+      placeholder: Periferal 0.6.0 · macOS 15.2 · Apple silicon
+    validations:
+      required: true
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: How often?
+      options:
+        - Every time
+        - Sometimes
+        - Once
