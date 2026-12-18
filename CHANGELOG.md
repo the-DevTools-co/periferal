@@ -1,5 +1,40 @@
 # Changelog
 
+## 0.6.0 · 2026-12-18
+
+**Agent sessions**
+
+Every agent now works in a session you can follow and undo, threads get formatting, quotes, images and edits, and connected links get a clearer look.
+
+### New
+
+- **Every agent works in a session.** An agent you connect opens a session with its goal before it changes anything, and closes it with a summary. Follow open and ended sessions in the Overview and the status bar.
+
+  [▶ Claude Code opens a session and edits R-01 while the status bar shows 1 open; the Overview's Agent sessions tab expands the session's goal, steps and changes, then Show in History lists only that session's changes](https://github.com/the-DevTools-co/periferal/releases/download/v0.6.0/every-agent-works-in-a-session.webm)
+- **Undo an agent's session.** Filter History by session to see everything an agent changed, and revert the whole session in one step.
+
+  ![History filtered to one Codex session, with its changes listed and a Revert session button](https://github.com/the-DevTools-co/periferal/releases/download/v0.6.0/undo-an-agent-s-session.png)
+
+### Improved
+
+- **Richer threads.** Replies are formatted as you type, and you can quote part of a message, attach images and edit your own messages. Threads are now numbered TH-01.
+
+  [▶ Claude Code opens a thread on a paragraph; Alex replies with bold text, a bulleted list and an attached image; Claude Code answers, and the reply shows in the Inbox](https://github.com/the-DevTools-co/periferal/releases/download/v0.6.0/richer-threads.webm)
+- **A clearer look for connected links.** GitHub, Linear, Notion, Slack, Figma, Claude and Granola links look clearer in lists, tiles, mentions and cards. You can now link Slack channels and files, and right-click a link to copy it or open it in your browser.
+
+  ![The Overview's Artefacts tab as a grid: a Figma frame, a merged GitHub pull request, a Notion page, a Linear issue in progress, a Slack message and image thumbnails](https://github.com/the-DevTools-co/periferal/releases/download/v0.6.0/a-clearer-look-for-connected-links.png)
+- **Back and Forward go further.** Back and Forward now step through the Overview's tabs and the details of a document or a block.
+- **A friendlier setup wizard.** Its buttons stay in view, and a new step shows the ways to work with your team: git, a shared drive or Periferal Cloud.
+
+### Fixed
+
+- **Fixes and polish.** Smaller fixes across the app.
+  - Unread threads and late tasks get a small pulsing dot in the Inbox;
+  - Settings and the workspace tabs come before your documents;
+  - Typing right after moving between columns with the arrow keys goes where the caret is;
+  - A document an agent edits from the command line no longer briefly shows its old text;
+  - A line holding only a space keeps it when the document is saved.
+
 ## 0.5.2 · 2026-12-16
 
 **Report bugs and request features from the app**

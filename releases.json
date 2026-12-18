@@ -26,21 +26,78 @@
     },
     {
       "version": "0.6.0",
-      "upcoming": true,
-      "title": "The next release",
-      "summary": "Cool stuff coming your way soon!",
+      "date": "2026-12-18",
+      "title": "Agent sessions",
+      "summary": "Every agent now works in a session you can follow and undo, threads get formatting, quotes, images and edits, and connected links get a clearer look.",
       "changes": [
         {
           "type": "new",
-          "heading": "Proper support for agent sessions.",
-          "text": "We teased the agent sessions with mocked data. And you liked it. So we are planning to add full support for them. You'll be able to see all your agents that are working, completed or failed on your spec. And all their changes in one place."
+          "heading": "Every agent works in a session.",
+          "text": "An agent you connect opens a session with its goal before it changes anything, and closes it with a summary. Follow open and ended sessions in the Overview and the status bar.",
+          "media": {
+            "url": "https://github.com/the-DevTools-co/periferal/releases/download/v0.6.0/every-agent-works-in-a-session.webm",
+            "type": "video",
+            "alt": "Claude Code opens a session and edits R-01 while the status bar shows 1 open; the Overview's Agent sessions tab expands the session's goal, steps and changes, then Show in History lists only that session's changes"
+          }
+        },
+        {
+          "type": "new",
+          "heading": "Undo an agent's session.",
+          "text": "Filter History by session to see everything an agent changed, and revert the whole session in one step.",
+          "media": {
+            "url": "https://github.com/the-DevTools-co/periferal/releases/download/v0.6.0/undo-an-agent-s-session.png",
+            "type": "image",
+            "alt": "History filtered to one Codex session, with its changes listed and a Revert session button"
+          }
         },
         {
           "type": "improved",
-          "heading": "And more...",
-          "text": "Improvements, fixes and performance are always in our pipeline."
+          "heading": "Richer threads.",
+          "text": "Replies are formatted as you type, and you can quote part of a message, attach images and edit your own messages. Threads are now numbered TH-01.",
+          "media": {
+            "url": "https://github.com/the-DevTools-co/periferal/releases/download/v0.6.0/richer-threads.webm",
+            "type": "video",
+            "alt": "Claude Code opens a thread on a paragraph; Alex replies with bold text, a bulleted list and an attached image; Claude Code answers, and the reply shows in the Inbox"
+          }
+        },
+        {
+          "type": "improved",
+          "heading": "A clearer look for connected links.",
+          "text": "GitHub, Linear, Notion, Slack, Figma, Claude and Granola links look clearer in lists, tiles, mentions and cards. You can now link Slack channels and files, and right-click a link to copy it or open it in your browser.",
+          "media": {
+            "url": "https://github.com/the-DevTools-co/periferal/releases/download/v0.6.0/a-clearer-look-for-connected-links.png",
+            "type": "image",
+            "alt": "The Overview's Artefacts tab as a grid: a Figma frame, a merged GitHub pull request, a Notion page, a Linear issue in progress, a Slack message and image thumbnails"
+          }
+        },
+        {
+          "type": "improved",
+          "heading": "Back and Forward go further.",
+          "text": "Back and Forward now step through the Overview's tabs and the details of a document or a block."
+        },
+        {
+          "type": "improved",
+          "heading": "A friendlier setup wizard.",
+          "text": "Its buttons stay in view, and a new step shows the ways to work with your team: git, a shared drive or Periferal Cloud."
+        },
+        {
+          "type": "fixed",
+          "heading": "Fixes and polish.",
+          "text": "Smaller fixes across the app.",
+          "points": [
+            "Unread threads and late tasks get a small pulsing dot in the Inbox;",
+            "Settings and the workspace tabs come before your documents;",
+            "Typing right after moving between columns with the arrow keys goes where the caret is;",
+            "A document an agent edits from the command line no longer briefly shows its old text;",
+            "A line holding only a space keeps it when the document is saved."
+          ]
         }
-      ]
+      ],
+      "files": {
+        "arm64": { "url": "https://github.com/the-DevTools-co/periferal/releases/download/v0.6.0/Periferal-0.6.0-arm64.dmg", "size": 139484279 },
+        "x64": { "url": "https://github.com/the-DevTools-co/periferal/releases/download/v0.6.0/Periferal-0.6.0-x64.dmg", "size": 146530792 }
+      },
+      "update": "https://github.com/the-DevTools-co/periferal/releases/download/v0.6.0/latest-mac.yml"
     },
     {
       "version": "0.5.2",
