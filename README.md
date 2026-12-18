@@ -82,4 +82,4 @@ Everything stays on your Mac: your documents are files in your folder, and Perif
 
 ---
 
-<sub>Periferal is in alpha. This repository holds its releases, documentation and issues; the source code is private.</sub>
+<sub>Periferal is in early release. This repository holds its releases, documentation and issues; the source code is private.</sub>
