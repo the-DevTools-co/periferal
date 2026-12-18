@@ -20,6 +20,53 @@
       ]
     },
     {
+      "version": "0.6.1",
+      "date": "2026-12-18",
+      "title": "A new Home page",
+      "summary": "Your workspace now opens on a Home page: the documents you were in, what needs you, and how each document is moving. And a first look at two views that are on their way.",
+      "changes": [
+        {
+          "type": "new",
+          "heading": "A Home page for your workspace.",
+          "text": "Click your workspace's name to see the documents you opened last, what needs your attention (unread threads, mentions, your tasks, your agents' sessions), each document's progress, and what changed since your last visit.",
+          "media": {
+            "url": "https://github.com/the-DevTools-co/periferal/releases/download/v0.6.1/a-home-page-for-your-workspace.png",
+            "type": "image",
+            "alt": "The Home page, with Jump back into it, Needs your attention and Current progress"
+          }
+        },
+        {
+          "type": "new",
+          "heading": "Graph and Execution board, coming soon.",
+          "text": "A switch at the top of each document previews two views on their way: your document as a connected graph, and its work on a board.",
+          "media": {
+            "url": "https://github.com/the-DevTools-co/periferal/releases/download/v0.6.1/graph-and-execution-board-coming-soon.png",
+            "type": "image",
+            "alt": "The Coming soon dialog for the Graph view of a document"
+          }
+        },
+        {
+          "type": "improved",
+          "heading": "Start with your agent.",
+          "text": "An empty Home page or document now offers a prompt to copy into your agent, to write the first document or requirement for you."
+        },
+        {
+          "type": "fixed",
+          "heading": "Fixes and polish.",
+          "points": [
+            "Moving a document's file to the Trash asks you once, not twice;",
+            "The Periferal logo at the top of the window opens periferal.dev."
+          ],
+          "text": "Smaller fixes across the app."
+        }
+      ],
+      "files": {
+        "arm64": { "url": "https://github.com/the-DevTools-co/periferal/releases/download/v0.6.1/Periferal-0.6.1-arm64.dmg", "size": 139499318 },
+        "x64": { "url": "https://github.com/the-DevTools-co/periferal/releases/download/v0.6.1/Periferal-0.6.1-x64.dmg", "size": 146579312 }
+      },
+      "update": "https://github.com/the-DevTools-co/periferal/releases/download/v0.6.1/latest-mac.yml"
+    },
+    {
       "version": "0.6.0",
       "date": "2026-12-18",
       "title": "Agent sessions",

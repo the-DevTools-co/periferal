@@ -1,5 +1,30 @@
 # Changelog
 
+## 0.6.1 · 2026-12-18
+
+**A new Home page**
+
+Your workspace now opens on a Home page: the documents you were in, what needs you, and how each document is moving. And a first look at two views that are on their way.
+
+### New
+
+- **A Home page for your workspace.** Click your workspace's name to see the documents you opened last, what needs your attention (unread threads, mentions, your tasks, your agents' sessions), each document's progress, and what changed since your last visit.
+
+  ![The Home page, with Jump back into it, Needs your attention and Current progress](https://github.com/the-DevTools-co/periferal/releases/download/v0.6.1/a-home-page-for-your-workspace.png)
+- **Graph and Execution board, coming soon.** A switch at the top of each document previews two views on their way: your document as a connected graph, and its work on a board.
+
+  ![The Coming soon dialog for the Graph view of a document](https://github.com/the-DevTools-co/periferal/releases/download/v0.6.1/graph-and-execution-board-coming-soon.png)
+
+### Improved
+
+- **Start with your agent.** An empty Home page or document now offers a prompt to copy into your agent, to write the first document or requirement for you.
+
+### Fixed
+
+- **Fixes and polish.** Smaller fixes across the app.
+  - Moving a document's file to the Trash asks you once, not twice;
+  - The Periferal logo at the top of the window opens periferal.dev.
+
 ## 0.6.0 · 2026-12-18
 
 **Agent sessions**
