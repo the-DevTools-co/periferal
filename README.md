@@ -25,6 +25,7 @@ Needs macOS 13 or later. Periferal updates itself. To check now, choose **Perife
 
 ## Get started
 
+| | |
 | **1. Pick a folder** | Your documents are plain `.md` files in a folder you choose. They never leave your Mac. |
 | **2. Connect your agents** | Claude Code, Codex, pi… In **Settings → Agents**, one click installs the `periferal` skill, so they read and edit your documents as themselves. |
 | **3. Write** | Requirements, decisions and implementation details, each with an id (`R-01`, `D-02`) you and your agents can point to. |
