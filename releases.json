@@ -2,6 +2,29 @@
   "minimumMacOS": "13",
   "releases": [
     {
+      "version": "0.7.0",
+      "upcoming": true,
+      "title": "The next release",
+      "summary": "A new Home page, an overview of your projects, and a faster app.",
+      "changes": [
+        {
+          "type": "new",
+          "heading": "A new Home page.",
+          "text": "Open your workspace to a greeting and the documents you worked on last, with live previews, so you can jump straight back in."
+        },
+        {
+          "type": "new",
+          "heading": "Projects overview.",
+          "text": "See all your projects and their documents on one page."
+        },
+        {
+          "type": "improved",
+          "heading": "Faster all around.",
+          "text": "Performance improvements across the app."
+        }
+      ]
+    },
+    {
       "version": "0.6.0",
       "upcoming": true,
       "title": "The next release",
