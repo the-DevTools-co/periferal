@@ -20,6 +20,63 @@
       ]
     },
     {
+      "version": "0.6.2",
+      "date": "2026-12-22",
+      "title": "Agents wait for your answers",
+      "summary": "Your agents can now ask you a question in a thread and wait. When you answer, mention them or resolve the thread, the same conversation picks up where it left off.",
+      "changes": [
+        {
+          "type": "new",
+          "heading": "Agents wait for your answers.",
+          "text": "An agent that needs you asks in a thread and waits there. Your reply wakes that same conversation, in Codex, Claude Code, Antigravity or Grok Build, and the thread says whether it got through.",
+          "points": [
+            "The thread shows which agent is waiting, and so does the session list;",
+            "Mentioning an agent, or resolving the thread it waits on, wakes it too;",
+            "When an agent can't be woken, you get a prompt to copy into it."
+          ],
+          "media": {
+            "url": "https://github.com/the-DevTools-co/periferal/releases/download/v0.6.2/agents-wait-for-your-answers.webm",
+            "type": "video",
+            "alt": "Claude Code asks a question in a thread and waits; the reply in Periferal wakes it, and it updates the requirement"
+          }
+        },
+        {
+          "type": "new",
+          "heading": "Choose where your reply goes.",
+          "text": "Under your reply, pick which of the agent's sessions gets it, start it in the background, copy a prompt, or don't send it at all.",
+          "media": {
+            "url": "https://github.com/the-DevTools-co/periferal/releases/download/v0.6.2/choose-where-your-reply-goes.png",
+            "type": "image",
+            "alt": "A reply to Claude Code with its Send to menu: the session waiting here, a Background conversation, Copy a prompt, or Don’t send"
+          }
+        },
+        {
+          "type": "improved",
+          "heading": "Only you wake your agents.",
+          "text": "An agent wakes only for its owner's own messages, written in the app on this computer. Messages that arrive in the document's file from elsewhere never wake it."
+        },
+        {
+          "type": "improved",
+          "heading": "Stopping a session tells the agent.",
+          "text": "When you stop an agent's session, its conversation is told right away, so it stops and lets you know."
+        },
+        {
+          "type": "fixed",
+          "heading": "Fixes and polish.",
+          "text": "Smaller fixes across the app.",
+          "points": [
+            "Codex started in another app's terminal can be woken;",
+            "Picking an agent to send to puts its mention back at the start of your reply."
+          ]
+        }
+      ],
+      "files": {
+        "arm64": { "url": "https://github.com/the-DevTools-co/periferal/releases/download/v0.6.2/Periferal-0.6.2-arm64.dmg", "size": 139678685 },
+        "x64": { "url": "https://github.com/the-DevTools-co/periferal/releases/download/v0.6.2/Periferal-0.6.2-x64.dmg", "size": 146765056 }
+      },
+      "update": "https://github.com/the-DevTools-co/periferal/releases/download/v0.6.2/latest-mac.yml"
+    },
+    {
       "version": "0.6.1",
       "date": "2026-12-18",
       "title": "A new Home page",

@@ -1,5 +1,34 @@
 # Changelog
 
+## 0.6.2 · 2026-12-22
+
+**Agents wait for your answers**
+
+Your agents can now ask you a question in a thread and wait. When you answer, mention them or resolve the thread, the same conversation picks up where it left off.
+
+### New
+
+- **Agents wait for your answers.** An agent that needs you asks in a thread and waits there. Your reply wakes that same conversation, in Codex, Claude Code, Antigravity or Grok Build, and the thread says whether it got through.
+  - The thread shows which agent is waiting, and so does the session list;
+  - Mentioning an agent, or resolving the thread it waits on, wakes it too;
+  - When an agent can't be woken, you get a prompt to copy into it.
+
+  [▶ Claude Code asks a question in a thread and waits; the reply in Periferal wakes it, and it updates the requirement](https://github.com/the-DevTools-co/periferal/releases/download/v0.6.2/agents-wait-for-your-answers.webm)
+- **Choose where your reply goes.** Under your reply, pick which of the agent's sessions gets it, start it in the background, copy a prompt, or don't send it at all.
+
+  ![A reply to Claude Code with its Send to menu: the session waiting here, a Background conversation, Copy a prompt, or Don’t send](https://github.com/the-DevTools-co/periferal/releases/download/v0.6.2/choose-where-your-reply-goes.png)
+
+### Improved
+
+- **Only you wake your agents.** An agent wakes only for its owner's own messages, written in the app on this computer. Messages that arrive in the document's file from elsewhere never wake it.
+- **Stopping a session tells the agent.** When you stop an agent's session, its conversation is told right away, so it stops and lets you know.
+
+### Fixed
+
+- **Fixes and polish.** Smaller fixes across the app.
+  - Codex started in another app's terminal can be woken;
+  - Picking an agent to send to puts its mention back at the start of your reply.
+
 ## 0.6.1 · 2026-12-18
 
 **A new Home page**
