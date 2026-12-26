@@ -20,6 +20,98 @@
       ]
     },
     {
+      "version": "0.7.0",
+      "date": "2026-12-26",
+      "title": "Answer your agents with a click",
+      "summary": "Agents can now ask you questions with options to pick from. You can also revert any change from History, filter a document's sections, and give tasks to your agents.",
+      "changes": [
+        {
+          "type": "new",
+          "heading": "Answer agents with a click.",
+          "text": "When an agent has options in mind, it asks with choices in a thread. Pick one or several, write your own under Other, and send all your answers in one reply.",
+          "points": [
+            "An agent can recommend an option and say what each one means;",
+            "You can still reply in your own words;",
+            "When you edit a reply, the agents it reached are told."
+          ],
+          "media": {
+            "url": "https://github.com/the-DevTools-co/periferal/releases/download/v0.7.0/answer-agents-with-a-click.webm",
+            "type": "video",
+            "alt": "Claude Code asks two questions in a thread; the answers are picked and sent in one reply, and Claude Code confirms them"
+          }
+        },
+        {
+          "type": "new",
+          "heading": "Revert a single change.",
+          "text": "Open a line in History to see what it changed and take back just that one: a status, a link, a task or a property, not only text. When a change can't be reverted, its line says why.",
+          "media": {
+            "url": "https://github.com/the-DevTools-co/periferal/releases/download/v0.7.0/revert-a-single-change.png",
+            "type": "image",
+            "alt": "A History line where Claude Code set R-01's status to building, with its before and after and a Revert this change button"
+          }
+        },
+        {
+          "type": "new",
+          "heading": "Filter your document and your Inbox.",
+          "text": "Show only the requirements, implementation details or decisions you need, by status, owner, any property or what they have. The Inbox filters its threads by unread, mentions of you and unanswered by you.",
+          "media": {
+            "url": "https://github.com/the-DevTools-co/periferal/releases/download/v0.7.0/filter-your-document-and-your-inbox.png",
+            "type": "image",
+            "alt": "A document's requirements filtered by status, showing only the approved and building ones"
+          }
+        },
+        {
+          "type": "new",
+          "heading": "One artefact, several blocks.",
+          "text": "Connect an artefact you already have to another block instead of adding it twice. Upload takes files and folders, and Periferal asks before adding something that's already there.",
+          "media": {
+            "url": "https://github.com/the-DevTools-co/periferal/releases/download/v0.7.0/one-artefact-several-blocks.png",
+            "type": "image",
+            "alt": "Searching the document's artefacts for “cursor” to connect one to R-01"
+          }
+        },
+        {
+          "type": "new",
+          "heading": "Give tasks to your agents.",
+          "text": "Your agents can own tasks, next to the people you work with, and find the ones that are theirs. To open these documents, anyone you share the files with needs this version too.",
+          "media": {
+            "url": "https://github.com/the-DevTools-co/periferal/releases/download/v0.7.0/give-tasks-to-your-agents.png",
+            "type": "image",
+            "alt": "The owner menu of a task, with Claude Code listed under Alex Oprescu"
+          }
+        },
+        {
+          "type": "improved",
+          "heading": "See what's new in the Overview.",
+          "text": "The Overview now lists every agent session that worked on the document, and orange dots show unread threads and new sessions. It opens faster too.",
+          "media": {
+            "url": "https://github.com/the-DevTools-co/periferal/releases/download/v0.7.0/see-what-s-new-in-the-overview.png",
+            "type": "image",
+            "alt": "The Overview's Agent sessions tab: Claude Code is waiting for an answer in TH-05"
+          }
+        },
+        {
+          "type": "fixed",
+          "heading": "Fixes and polish.",
+          "text": "Smaller improvements and fixes across the app.",
+          "points": [
+            "Mentioning a block links the two, and removing one asks about the other;",
+            "You can rename your workspace, and change your name and email, in Settings. After a new email, people you share files with need this version too;",
+            "Agents can comment on exact words, and change a document's properties;",
+            "Documents you haven't opened yet say new in the sidebar;",
+            "Hovering a picture, video or prototype in a list shows it larger;",
+            "A connected agent opens in your terminal from Settings;",
+            "The product tour starts with three ways to use Periferal."
+          ]
+        }
+      ],
+      "files": {
+        "arm64": { "url": "https://github.com/the-DevTools-co/periferal/releases/download/v0.7.0/Periferal-0.7.0-arm64.dmg", "size": 139769121 },
+        "x64": { "url": "https://github.com/the-DevTools-co/periferal/releases/download/v0.7.0/Periferal-0.7.0-x64.dmg", "size": 146850381 }
+      },
+      "update": "https://github.com/the-DevTools-co/periferal/releases/download/v0.7.0/latest-mac.yml"
+    },
+    {
       "version": "0.6.2",
       "date": "2026-12-22",
       "title": "Agents wait for your answers",

@@ -1,5 +1,49 @@
 # Changelog
 
+## 0.7.0 · 2026-12-26
+
+**Answer your agents with a click**
+
+Agents can now ask you questions with options to pick from. You can also revert any change from History, filter a document's sections, and give tasks to your agents.
+
+### New
+
+- **Answer agents with a click.** When an agent has options in mind, it asks with choices in a thread. Pick one or several, write your own under Other, and send all your answers in one reply.
+  - An agent can recommend an option and say what each one means;
+  - You can still reply in your own words;
+  - When you edit a reply, the agents it reached are told.
+
+  [▶ Claude Code asks two questions in a thread; the answers are picked and sent in one reply, and Claude Code confirms them](https://github.com/the-DevTools-co/periferal/releases/download/v0.7.0/answer-agents-with-a-click.webm)
+- **Revert a single change.** Open a line in History to see what it changed and take back just that one: a status, a link, a task or a property, not only text. When a change can't be reverted, its line says why.
+
+  ![A History line where Claude Code set R-01's status to building, with its before and after and a Revert this change button](https://github.com/the-DevTools-co/periferal/releases/download/v0.7.0/revert-a-single-change.png)
+- **Filter your document and your Inbox.** Show only the requirements, implementation details or decisions you need, by status, owner, any property or what they have. The Inbox filters its threads by unread, mentions of you and unanswered by you.
+
+  ![A document's requirements filtered by status, showing only the approved and building ones](https://github.com/the-DevTools-co/periferal/releases/download/v0.7.0/filter-your-document-and-your-inbox.png)
+- **One artefact, several blocks.** Connect an artefact you already have to another block instead of adding it twice. Upload takes files and folders, and Periferal asks before adding something that's already there.
+
+  ![Searching the document's artefacts for “cursor” to connect one to R-01](https://github.com/the-DevTools-co/periferal/releases/download/v0.7.0/one-artefact-several-blocks.png)
+- **Give tasks to your agents.** Your agents can own tasks, next to the people you work with, and find the ones that are theirs. To open these documents, anyone you share the files with needs this version too.
+
+  ![The owner menu of a task, with Claude Code listed under Alex Oprescu](https://github.com/the-DevTools-co/periferal/releases/download/v0.7.0/give-tasks-to-your-agents.png)
+
+### Improved
+
+- **See what's new in the Overview.** The Overview now lists every agent session that worked on the document, and orange dots show unread threads and new sessions. It opens faster too.
+
+  ![The Overview's Agent sessions tab: Claude Code is waiting for an answer in TH-05](https://github.com/the-DevTools-co/periferal/releases/download/v0.7.0/see-what-s-new-in-the-overview.png)
+
+### Fixed
+
+- **Fixes and polish.** Smaller improvements and fixes across the app.
+  - Mentioning a block links the two, and removing one asks about the other;
+  - You can rename your workspace, and change your name and email, in Settings. After a new email, people you share files with need this version too;
+  - Agents can comment on exact words, and change a document's properties;
+  - Documents you haven't opened yet say new in the sidebar;
+  - Hovering a picture, video or prototype in a list shows it larger;
+  - A connected agent opens in your terminal from Settings;
+  - The product tour starts with three ways to use Periferal.
+
 ## 0.6.2 · 2026-12-22
 
 **Agents wait for your answers**
