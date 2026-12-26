@@ -2,7 +2,7 @@
   "minimumMacOS": "13",
   "releases": [
     {
-      "version": "0.7.0",
+      "version": "0.8.0",
       "upcoming": true,
       "title": "The next release",
       "summary": "An overview of your projects, and a faster app.",
