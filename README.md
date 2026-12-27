@@ -5,14 +5,14 @@
 <h1 align="center">Periferal</h1>
 
 <p align="center">
-  Product Specs that you and your agents collaborate over. Everything is synced into local markdown files.<br>
+  Product Specs you collaborate on with your local agents, your team, and all their agents. Everything is synced into local markdown files or shared cloud documents - your choice.<br>
   <a href="https://github.com/the-DevTools-co/periferal/releases/latest"><b>Download for macOS</b></a>
   · <a href="https://periferal.dev/downloads/">Release notes</a>
   · <a href="https://github.com/the-DevTools-co/periferal/issues/new/choose">Report a bug</a>
 </p>
 
 <p align="center">
-  <img src="assets/get-started.jpg" alt="The Periferal workspace with the Get started checklist" width="900">
+  <img src="assets/get-started.jpg" alt="The Periferal workspace" width="900">
 </p>
 
 ## Install
