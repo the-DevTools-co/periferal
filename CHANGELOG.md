@@ -1,5 +1,35 @@
 # Changelog
 
+## 0.7.1 · 2026-12-26
+
+**See everything an agent did**
+
+Open an agent session to see its steps, its changes and its history in one place, and take back only the part you don't want. Tasks and threads in the Overview are easier to sort and filter too.
+
+### New
+
+- **Agent sessions in full.** A session's card is now a short summary. Full details opens everything the agent did: a timeline of its steps and changes, its outcomes and its history.
+  - Pick one or more steps to see only their history;
+  - Revert selected takes back just those steps, after showing you what will change;
+  - You can undo the revert right away.
+
+  ![Full details of a Claude Code session: a timeline of six steps, what it created and updated, and the history of step 4 with a Revert selected button](https://github.com/the-DevTools-co/periferal/releases/download/v0.7.1/agent-sessions-in-full.png)
+- **Sort your tasks.** The Overview's tasks are one list that you sort by status, due date, owner or their order in the document. Add several sorts and drag them into the order you want.
+
+  ![The Overview's tasks sorted by status, then due date, then owner](https://github.com/the-DevTools-co/periferal/releases/download/v0.7.1/sort-your-tasks.png)
+
+### Improved
+
+- **Open and resolved threads.** The Overview's threads have an Open and a Resolved tab. You can filter them by unread, mentions of you and unanswered by you, as in the Inbox.
+
+  ![The Overview's Threads list with its Open and Resolved tabs](https://github.com/the-DevTools-co/periferal/releases/download/v0.7.1/open-and-resolved-threads.png)
+
+### Fixed
+
+- **Fixes and polish.** Smaller improvements and fixes across the app.
+  - A block that was added with a link can be reverted from History;
+  - Undo in a notification works while a dialog is open.
+
 ## 0.7.0 · 2026-12-26
 
 **Answer your agents with a click**
